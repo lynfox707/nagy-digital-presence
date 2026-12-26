@@ -77,7 +77,7 @@ export function Footer() {
       <div className="wrap">
         <div>
           <b>ناجي رزق ناجي</b>
-          <p>مدير إداري | مراقب مالي وداخلي</p>
+          <p>مدير إداري وتطوير مؤسسي | رقابة مالية وتشغيلية</p>
           <p style={{ direction: "ltr", textAlign: "right", marginTop: 8 }}>
             01103438738 · nagyelraey@gmail.com
           </p>
