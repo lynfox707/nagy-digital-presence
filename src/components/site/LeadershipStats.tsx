@@ -8,8 +8,8 @@ interface StatCardItem {
 
 const STAT_CARDS: readonly StatCardItem[] = [
   {
-    value: "350,000+ جنيه",
-    tag: "مرجع من حالة سابقة موثقة",
+    value: "350,000 جنيه",
+    tag: "قيمة من حالة مهنية سابقة",
     description: "قيمة أموال ومنافع تم كشفها وضبطها واستردادها لصالح الشركة في حالة سابقة.",
   },
   {
