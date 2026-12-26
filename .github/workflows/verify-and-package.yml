@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - future-2126-redesign
+      - main
 
 permissions:
   contents: read
