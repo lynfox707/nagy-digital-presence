@@ -1,0 +1,1 @@
+Nagy's Digital Presence — experimental working copy initialized from gm-nagy. Full project import in progress.
